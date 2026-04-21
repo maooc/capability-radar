@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>能力雷达图</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="container">
+        <div id="info">
+            <h1>能力雷达图</h1>
+            <div id="controls">
+                <select id="datasetSelect">
+                    <option value="productA">产品A</option>
+                    <option value="productB">产品B</option>
+                    <option value="productC">产品C</option>
+                </select>
+                <button id="rotateBtn">自动旋转</button>
+                <button id="filterBtn">筛选</button>
+                <button id="exportBtn">导出</button>
+            </div>
+            <div id="legend"></div>
+        </div>
+        <canvas id="canvas"></canvas>
+        <div id="tooltip"></div>
+    </div>
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
